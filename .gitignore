@@ -37,3 +37,64 @@ yarn-error.*
 *.tsbuildinfo
 
 app-example
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+android/app/*.keystore
+android/app/debug.keystore
+
+# Firebase
+.firebase/
+.firebase-debug.log
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage
+coverage/
+*.lcov
+
+# Misc
+*.swp
+*.swo
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+*.rej
+*.DS_Store
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+.idea/
+*.iml
+*.ipr
+*.iws
+*.db
+*.sqlite
+*.sqlite3
+*.pdb
+*.pid
+*.seed
+*.pid.lock
+*.gz
+*.zip
+*.tar
+*.rar
+*.7z
+*.tgz
+*.log
+*.out
+*.lock
